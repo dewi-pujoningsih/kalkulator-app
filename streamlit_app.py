@@ -1,6 +1,6 @@
 import streamlit as st
 import math 
-st.title(":blue[Kalkulator Aritmatika]:rocket:")
+st.title(":blue[Belajar Streamlit 1 Desember 2026]:rocket:")
 st.header(":red[Aplikasi untuk menghitung operasi aritmatika]")
 number = st.number_input("Masukkan Angka",min_value=0)
 satu,dua,tiga,empat,lima=st.columns(5)
